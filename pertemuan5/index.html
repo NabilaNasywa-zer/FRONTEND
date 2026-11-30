@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>getElementById</title>
+    <style>
+        /* .kelas1 {
+            color: orange;
+        }
+        .kelas2 {
+            color: purple;
+        } */
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <p>paragraf pertama</p>
+    </div>
+    <!-- <p class="kelas">hai</p>
+    <p class="kelas1">hai</p>
+    <p id="judul">Belajar DOM dengan getElementById</p> -->
+    <!-- <img src="hehe.jpeg" alt="anu hehe"> -->
+    <!-- <p class="kelas1">hai</p>
+    <p class="kelas2">kelas</p>
+    <p id="text">Ini baru </p>
+    <<button onclick="berubah()"">berubah wok</button> -->
+    <br>
+    <button onclick="ubah()">Ubah</button>
+    
+    <script>
+        function ubah() {
+            const container = document.querySelector('.container');
+            const anjay = document.createElement('z');
+            anjay.textContent = 'paragraf kedua';
+            container.appendChild(anjay); //kLo mau diaktifin semua kasih beda beda functionnya
+            // const teks = document.getElementById("judul"); //ada yang querySelector tapi gak tau kenapa gak bisa bjir (pake teks ternyata bukan text awokawokawok)
+            // teks.textContent = "Teks berubah (getElementById)";
+            // const teks = document.querySelector(".kelas1");
+            // teks.textContent = "halo";
+            // teks.style.color = "blue";
+            // teks.style.fontSize = "100px";
+            // document.getElementById("text").classList.toggle("kelas1")
+
+        }
+        
+        // function berubah() {
+        //     const teks = document.getElementsByClassName("info");
+        //     teks[1].textContent = "Berubah";
+        // }
+  
+        </script>
+
+ 
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const test = {
+            key: "Leki gay",
+            key1: 1234,
+            key2: true,
+            hello: {
+                hello: "Hai",
+                hello2: "Pukimak"
+            },
+            ngene: (nilai1, nilai2) => { 
+                console.log(nilai1);
+                
+                
+                // console.log(this.key1); //this dipake buat ambil nilai dari variabe di luar function namun masih berada di satu domain yang sama (ngarah ke objeknya)
+                // ada arrow function wok
+                // return nilai1 + nilai2; //kalo gak ada return bakalan undefined
+            }
+            // sksk: function () {
+            //     console.log('Ngene wak')
+
+            //     return 1234
+            // }
+        }
+        console.log(test.ngene(18, 30)); //kalo udah ada default di parameter kedua aja baru taro angka di console.log
+        // tapi nilai yag ada di sini bakalan dimasukkin ke parameter pertama, jadi gak bisa kalo parameter pertama udah ada defaultnya 
+        const j = "zer"
+        console.log(j)
+
+        let a = 1234
+        console.log(a)
+        
+        console.log(test.key);
+        console.log(test.key1);
+        console.log(test.key2);
+        console.log(test.hello);
+    
+        //tanpa titik koma masih bisa kalo js
+        
+        // if (true) {
+        //     let b = "deym";
+        //     console.log (b)
+        //     console.log (typeof b);
+        //     console.log (b.toUpperCase());
+
+        //     var a = "Haloo"; //var hanya digunakan pada zaman dulu (sudah tidak digunakan lagi saat ini)
+        //     let q = 'oke';
+        //     const p = "tes";
+        // }
+        // console.log (a);
+        // console.log (q);
+        // console.log (p);
+
+        // function nama_function() {
+        //     let a = "Value";
+        //     console.log(a);
+        // }
+        // nama_function();
+
+        // let p = "value" ;
+        // console.log (p);
+        // p = "value2";
+
+        // const a = "Hai"; 
+        // console.log (a);
+    </script>
+</body>
+</html>

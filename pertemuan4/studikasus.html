@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=scr, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const player = {
+            nama: "Budi",
+            level: 1,
+            levelUp: function() {
+                console.log('level up');
+
+                let naik = 0
+
+                const interval = setInterval(() => {
+                    if (naik < 3) {
+                        this.level += 1
+                        naik++
+
+                        console.log(this.nama, this.level);
+                    } else {
+                        clearInterval(interval);
+                        console.log(this.nama);
+                    }
+                        
+                }, 1000);
+                
+                
+            } 
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        status {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <p id = "status"></p>
+    <button onclick ="status()">Tampilkan Status</button>
+    <p class = "nama">Nama : Gojo Satoru</p>
+    <button onclick="ganti()">Ganti nama</button>
+
+    <script>
+        function ganti() {
+            const teks = document.querySelector(".nama");
+            teks.textContent = "Nama : Satoru gojo";
+        }
+        function status() {
+            const teks = document.querySelector("#status");
+            teks.textContent = "Status : Kiko"
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 6</title>
+</head>
+<body>
+    <!-- <button id = "click">Tekan saya</button> -->
+
+    <form action="" id = "submit">
+        <label for="">Masukkan nama</label>
+        <input name ="nama" type="text"> <br>
+        <br>
+        <label for="">Masukkan NIM</label>
+        <input name ="nim" type="number"> <br>
+        <br>
+        <button id = "submit">Kirim</button>
+    </form>
+
+    <script>
+        // const btn = document.querySelector('#click')
+        const btn = document.querySelector("#submit");
+        const pencarian = document.getElementById('pencarian');
+
+        btn.addEventListener("input", function (e) {
+            let hasil = e.target.value;
+            console.log(hasil);     
+        });
+
+        // btn.addEventListener("submit", function (e) {
+        //     e.preventDefault();
+        //     console.log("Data terkirim");
+
+        //     alert("Form berhasil terkirim");
+        //     e.preventDefault;
+        // })
+
+        // btn.addEventListener("click", function (){
+        //     console.log("Tombol ditekan")
+        // }) //katanya ini sama kayak yang dipertemuan 5
+    </script>
+</body>
+</html>
